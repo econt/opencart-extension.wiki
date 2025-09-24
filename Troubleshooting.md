@@ -1,4 +1,4 @@
-[⬅️ Назад към Начало](/wiki)
+[⬅️ Назад към Начало](https://github.com/econt/opencart-extension/wiki/Home)
 
 # Отстраняване на проблеми
 

@@ -1,5 +1,13 @@
 # Econt за OpenCart — Уики (Начало)
 
+<div align="center">
+  <img src="images/econt-logo.png" alt="Econt Logo" height="100" style="margin-right: 50px;">
+  <span style="position: absolute;margin-top: 30px; font-size: 24px; font-weight: bold; margin-left: -30px;">+</span>
+  <img src="images/opencart-logo.png" alt="OpenCart Logo" height="100" style="margin-right: 50px;">
+</div>
+
+---
+
 # 📖 Преглед
 Официалният Econt Opencart плъгин предоставя пълна интеграция между вашия Opencart магазин и системата за доставки на Econt Express. 
 С този плъгин можете да автоматизирате изцяло процеса на доставка и да предоставите на клиентите си професионално изживяване при поръчките.
