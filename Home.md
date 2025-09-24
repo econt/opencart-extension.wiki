@@ -1,9 +1,8 @@
 # Econt за OpenCart — Уики (Начало)
 
 <div align="center">
-  <img src="images/econt-logo.png" alt="Econt Logo" height="100" style="margin-right: 50px;">
-  <span style="position: absolute;margin-top: 30px; font-size: 24px; font-weight: bold; margin-left: -30px;">+</span>
-  <img src="images/opencart-logo.png" alt="OpenCart Logo" height="100" style="margin-right: 50px;">
+  <img src="images/econt-logo.png" alt="Econt Logo" height="100">
+  <img src="images/opencart-logo.png" alt="OpenCart Logo" height="80">
 </div>
 
 ---
