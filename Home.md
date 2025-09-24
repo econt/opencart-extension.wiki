@@ -7,10 +7,10 @@
 # ⚡ Бърз старт - За 10 минути до готова интеграция
 | 📋 Стъпка | 📄 Ръководство                    | ⏱️ Време | 🎯 Резултат         |
 |-----------|-----------------------------------|----------|---------------------|
-| **1**     | [🛠️ Инсталация](Installation.md) | 2        | Инсталиран плъгин   |
-| **2**     | [⚙️ Настройки](Settings.md)       | 3        | Активиран плъгин    |
-| **3**     | [🚚 Доставка](Delivery.md)        | 5        | Настроено за работа |
-| **4**     | [📦 Продукти](Products.md)        | ?        | Готови за продажба  |
+| **1**     | [🛠️ Инсталация](https://github.com/econt/opencart-extension/wiki/Installation.md) | 2        | Инсталиран плъгин   |
+| **2**     | [⚙️ Настройки](https://github.com/econt/opencart-extension/wiki/Settings.md)       | 3        | Активиран плъгин    |
+| **3**     | [🚚 Доставка](https://github.com/econt/opencart-extension/wiki/Delivery.md)        | 5        | Настроено за работа |
+| **4**     | [📦 Продукти](https://github.com/econt/opencart-extension/wiki/Products.md)        | ?        | Готови за продажба  |
 
 > 💡 Съвет: Започнете с Demo режим за безопасно тестване на интеграцията
 
@@ -54,11 +54,11 @@
 | **Вариации с тегло** | За променливи продукти | За всяка вариация отделно |
 
 # 🏁 Започване
-- [📥 Инсталация](Installation.md) - Стъпка по стъпка инсталация на плъгина
-- [⚙️ Първоначална настройка](Settings.md) - API конфигурация и основни настройки
-- [📦 Настройка на продукти](Products.md) - Конфигуриране на тегла и параметри
+- [📥 Инсталация](https://github.com/econt/opencart-extension/wiki/Installation.md) - Стъпка по стъпка инсталация на плъгина
+- [⚙️ Първоначална настройка](https://github.com/econt/opencart-extension/wiki/Settings.md) - API конфигурация и основни настройки
+- [📦 Настройка на продукти](https://github.com/econt/opencart-extension/wiki/Products.md) - Конфигуриране на тегла и параметри
 ## 🔧 Поддръжка
-- [🛠️ Отстраняване на проблеми](Troubleshooting.md) - Решения за чести проблеми и диагностика
+- [🛠️ Отстраняване на проблеми](https://github.com/econt/opencart-extension/wiki/Troubleshooting.md) - Решения за чести проблеми и диагностика
 - 📸 Визуален гид
 Всички страници съдържат детайлни скрийншоти от всяка стъпка на настройката за по-лесно следване на инструкциите.
 
@@ -70,7 +70,7 @@
 - 🐛 [GitHub Issues: Съобщете проблем](https://github.com/econt/opencart-extension/issues/new)
 - 💬 Дискусии: GitHub Discussions
 ## Преди да се свържете с поддръжката
-1. Проверете [Troubleshooting](Troubleshooting.md) страницата
+1. Проверете [Troubleshooting](https://github.com/econt/opencart-extension/wiki/Troubleshooting.md) страницата
 2. Претърсете съществуващите [Issues](https://github.com/econt/opencart-extension/issues)
 3. Подгответе системна информация и debug логове
 
