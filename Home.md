@@ -18,10 +18,10 @@
  
  ## 🔗 Бързи връзки
  - [🛠️ Инсталация](https://github.com/econt/opencart-extension/wiki/Installation)
- - [🛠️ Ъпгрейд/Инсталиране на нова версия](https://github.com/econt/opencart-extension/wiki/Upgrade)
  - [⚙️ Настройки](https://github.com/econt/opencart-extension/wiki/Settings)
  - [🚚 Доставка](https://github.com/econt/opencart-extension/wiki/Delivery)
  - [📦 Продукти](https://github.com/econt/opencart-extension/wiki/Products)
+ - [🛠️ Ъпгрейд/Инсталиране на нова версия](https://github.com/econt/opencart-extension/wiki/Upgrade)
  - [🛠️ Отстраняване на проблеми](https://github.com/econt/opencart-extension/wiki/Troubleshooting)
  - [🐛 Съобщете проблем](https://github.com/econt/opencart-extension/issues/new)
  
