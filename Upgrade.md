@@ -8,7 +8,9 @@
 
 ## 📥 Изтеглете новата версия на модула
 
-🔹 [Кликнете тук](https://static-content.econt.com/cms/integrations-delivery/modules/econt_delivery.ocmod.zip) за да изтеглите най-новата версия на модула **Econt Delivery за OpenCart 3.0+**
+🔹 [Кликнете тук](https://github.com/econt/opencart-extension/releases/latest/download/econt_delivery.ocmod.zip) за да изтеглите най-новата версия на модула **Econt Delivery за OpenCart 3.0+**
+
+🔹 За OpenCart 4.0.2.0+ изтеглете [econt_delivery_oc4.ocmod.zip](https://github.com/econt/opencart-extension/releases/latest/download/econt_delivery_oc4.ocmod.zip) и следвайте [Обновяване на версия 4.0.2.0+](https://github.com/econt/opencart-extension/wiki/Installation#-обновяване-на-версия-4020). Стъпките по-долу са за OpenCart 3.
 
 ## 🛠️ Стъпки за ъпгрейд на модул версия 3.0+
 
